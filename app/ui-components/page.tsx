@@ -13,7 +13,7 @@ const page = () => {
 
     const handleError = () => {
         toast.custom((id) => (
-        <AlertError id={id} title='Something Went Wrong!' description='An unexpected error occurred. Please try again.' />
+        <AlertError id={id} title='Something Went Wrong!' description='An unexpected error occurred.' />
         ));
     }
     const handleReward = () => {

@@ -68,28 +68,9 @@ export default function Header() {
   const { setTheme, resolvedTheme } = useTheme();
   const isClient = useIsClient();
 
-  const toggleTheme = (event: React.MouseEvent<HTMLButtonElement>) => {
-    const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    const currentTheme = resolvedTheme || "light";
-    const newMode = currentTheme === "light" ? "dark" : "light";
-
-    if (!document.startViewTransition || prefersReducedMotion) {
-      setTheme(newMode);
-      return;
-    }
-
-    const { clientX: x, clientY: y } = event;
-    const root = document.documentElement;
-
-    root.style.setProperty("--x", `${x}px`);
-    root.style.setProperty("--y", `${y}px`);
-
-    document.startViewTransition(() => {
-      setTheme(newMode);
-    });
+  const toggleTheme = () => {
+    const newMode = resolvedTheme === "light" ? "dark" : "light";
+    setTheme(newMode);
   };
 
   return (

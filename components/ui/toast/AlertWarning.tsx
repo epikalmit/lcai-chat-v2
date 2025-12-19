@@ -16,9 +16,9 @@ const AlertWarning = ({
   id
 }: AlertInfoProps) => {
   return (
-    <div className={`rounded-[20px] bg-gradient-to-r dark:from-[#f5c10456] from-[#f5c10436] to-[#f5c10413] dark:to-[#f5c10421] w-full min-w-75 sm:min-w-90 relative p-0.5`}
+    <div className={`rounded-[20px] bg-linear-to-r dark:from-[#f5c10456] from-[#f5c1041e] to-[#f5c10409] dark:to-[#f5c10421] w-full min-w-75 sm:min-w-90 relative p-[1.6px]`}
     >
-      <div className={`rounded-[18px] bg-[linear-gradient(90deg,#FFEFD3_0%,#FFFDF9_38.81%)] shadow-[0_8px_36px_rgba(0,0,0,0.10)] w-full px-4 py-3 flex gap-3 dark:bg-[linear-gradient(90deg,#463704_0%,#261D00_70.83%)] dark:shadow-[-10px_0_30px_rgba(152,120,0,0.30),_0_20px_40px_rgba(0,0,0,0.40)]
+      <div className={`rounded-[18px] bg-[linear-gradient(90deg,#FFEFD3_0%,#FFFDF9_38.81%)] shadow-[0_8px_36px_rgba(0,0,0,0.10)] w-full px-4 py-3 flex gap-3 dark:bg-[linear-gradient(90deg,#463704_0%,#261D00_70.83%)] dark:shadow-[-10px_0_30px_rgba(152,120,0,0.30),0_20px_40px_rgba(0,0,0,0.40)]
  ${
         title && description ? "items-start" : "items-center"
       }`}>

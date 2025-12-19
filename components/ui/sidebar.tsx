@@ -520,11 +520,15 @@ const SidebarMenuItem = React.forwardRef<
 SidebarMenuItem.displayName = "SidebarMenuItem";
 
 const sidebarMenuButtonVariants = cva(
+<<<<<<< Updated upstream
   "peer/menu-button group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!p-2 flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left text-content-strong text-sm outline-none ring-sidebar-ring transition-[width,height,padding] transition-all duration-350 hover:bg-surface-base-subtle active:bg-surface-base-subtle disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-surface-base-subtle data-[state=open]:hover:bg-surface-base-subtle [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0",
+=======
+  "peer/menu-button group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!p-2 text-content-strong flex w-full items-center gap-2 overflow-hidden rounded-md p-2 text-left text-sm outline-none ring-sidebar-ring transition-[width,height,padding] hover:bg-surface-base-faint dark:hover:bg-surface-base-light transition-all duration-350 active:bg-surface-base-faint disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-surface-base-faint dark:data-[active=true]:bg-surface-base-light [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0",
+>>>>>>> Stashed changes
   {
     variants: {
       variant: {
-        default: "hover:bg-accent",
+        default: "",
         outline:
           "bg-surface-base-subtle hover:bg-sidebar-accent hover:shadow-[0_0_0_1px_hsl(var(--sidebar-accent))]",
       },
@@ -612,8 +616,12 @@ const SidebarMenuAction = React.forwardRef<
   return (
     <Comp
       className={cn(
+<<<<<<< Updated upstream
         "absolute top-[3px]! right-1 flex aspect-square size-6.5 items-center justify-center rounded-md p-0 text-sidebar-foreground outline-none ring-sidebar-ring transition-transform hover:bg-sidebar-accent hover:text-sidebar-accent-foreground focus-visible:ring-2 peer-hover/menu-button:text-sidebar-accent-foreground [&>svg]:size-4 [&>svg]:shrink-0",
         // Increases the hit area of the button on mobile.
+=======
+        "absolute right-1 top-[3px]! flex aspect-square size-6.5 items-center justify-center rounded-md p-0 text-sidebar-foreground outline-none transition-transform hover:bg-surface-base-faint dark:hover:bg-surface-base-light data-[state=open]:bg-surface-base-faint dark:data-[state=open]:bg-surface-base-light hover:text-sidebar-accent-foreground peer-hover/menu-button:text-sidebar-accent-foreground [&>svg]:size-4 [&>svg]:shrink-0",
+>>>>>>> Stashed changes
         "after:-inset-2 after:absolute after:md:hidden",
         "peer-data-[size=sm]/menu-button:top-1",
         "peer-data-[size=default]/menu-button:top-1.5",

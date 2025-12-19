@@ -159,7 +159,11 @@ const PurePreviewMessage = ({
                   <div key={key}>
                     <MessageContent
                       className={cn({
+<<<<<<< Updated upstream
                         "wrap-break-word w-fit rounded-2xl bg-surface-base-faint px-3 py-2 text-content-strong":
+=======
+                        "wrap-break-word w-fit -tracking-[0.16px] rounded-2xl px-3 py-2 bg-surface-base-faint text-content-strong":
+>>>>>>> Stashed changes
                           message.role === "user",
                         "bg-transparent px-0 py-0 text-left":
                           message.role === "assistant",
@@ -270,16 +274,17 @@ const PurePreviewMessage = ({
             return null;
           })}
 
-          {!isReadonly && (
+          {!isReadonly && mode !== "edit" && (
             <MessageActions
-              chatId={chatId}
-              isLoading={isLoading}
-              key={`action-${message.id}`}
-              message={message}
-              setMode={setMode}
-              vote={vote}
+            chatId={chatId}
+            isLoading={isLoading}
+            key={`action-${message.id}`}
+            message={message}
+            setMode={setMode}
+            vote={vote}
             />
           )}
+
         </div>
       </div>
     </motion.div>

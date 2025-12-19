@@ -1,4 +1,3 @@
-import { Gift } from "lucide-react";
 import AlertCloseButton from "./AlertCloseButton";
 import RewardIconSvg from "./RewardIconSvg";
 
@@ -17,9 +16,9 @@ const AlertReward = ({
   id
 }: AlertInfoProps) => {
   return (
-    <div className={`rounded-[20px] bg-gradient-to-r from-[#ca12b82d] dark:from-[rgba(214,14,179,0.20)] dark:to-[#ca12b829] to-[#ca12b80e] w-full min-w-75 sm:min-w-90 relative p-0.5`}
+    <div className={`rounded-[20px] bg-linear-to-r from-[#ca12b829] to-[#ca12b807] dark:from-[rgba(214,14,179,0.20)] dark:to-[#ca12b816] w-full min-w-75 sm:min-w-90 relative p-[1.6px]`}
     >
-      <div className={`rounded-[18px] bg-[linear-gradient(90deg,#FFD9F6_0%,#F0EEFF_88.1%)] shadow-[0_8px_36px_rgba(0,0,0,0.10)] dark:bg-[linear-gradient(90deg,#3A0E38_0%,#140815_100%)] dark:shadow-[-10px_0_30px_rgba(212,11,179,0.30),_0_20px_40px_rgba(0,0,0,0.40)] w-full px-4 py-3 flex gap-3 ${
+      <div className={`rounded-[18px] bg-[linear-gradient(90deg,#FFD9F6_0%,#F0EEFF_88.1%)] shadow-[0_8px_36px_rgba(0,0,0,0.10)] dark:bg-[linear-gradient(90deg,#3A0E38_0%,#140815_100%)] dark:shadow-[-10px_0_30px_rgba(212,11,179,0.30),0_20px_40px_rgba(0,0,0,0.40)] w-full px-4 py-3 flex gap-3 ${
         title && description ? "items-start" : "items-center"
       }`}>
       {/* main content */}
