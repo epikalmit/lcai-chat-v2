@@ -136,16 +136,7 @@ export function AppSidebar({ user }: { user: User | undefined }) {
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
                     <Button
-<<<<<<< Updated upstream
-                      className={`h-8.5 w-8.5 text-content-default hover:bg-surface-base-faint hover:text-content-default data-[state=open]:bg-surface-base-faint ${
-                        user
-                          ? "text-content-default"
-                          : "text-content-extraLight"
-                      }`}
-                      disabled={!user}
-=======
                       className={`h-8.5 w-8.5 text-content-default data-[state=open]:bg-surface-base-faint dark:data-[state=open]:bg-surface-base-light ${user ? "text-content-default" : "text-content-extraLight"}`}
->>>>>>> Stashed changes
                       type="button"
                       variant="ghost"
                     >
